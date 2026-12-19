@@ -16,4 +16,7 @@ A single-screen 2D HTML5 Canvas / JavaScript condense-driven platformer set in s
 ## Levels & Mechanics
 - **Deck 01 (Ballast Tutorial Hold)**: Controlled tutorial room to master basic coupled-ring alignment and elixir condensation before shifting cannon ballast begins cycling.
 - **Deck 02 (Split-Lane Coupled Bilge)**: Dual-target finale across split rigging lanes with a 3-ring coupled gear chain, tighter timer, and fast-rolling cannon ballasts.
+
+## Objective
+Align every linked ring with its green target notch, then hold the condensation control beside a compatible flask. Complete all elixirs before the timer expires or the flask overheats.
 "# Game-6" 
