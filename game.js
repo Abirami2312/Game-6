@@ -794,6 +794,11 @@ function drawHUD() {
     const doneCount = level.flasks.filter((f) => f.isolated).length;
     ctx.fillStyle = '#5ef2c8';
     ctx.fillText(`ELIXIRS: ${doneCount}/${level.flasks.length}`, 960, 47);
+
+    if (bestTimes[currentLevel] !== undefined) {
+      ctx.fillStyle = '#9ec5d9';
+      ctx.fillText(`BEST: ${bestTimes[currentLevel].toFixed(1)}s`, 1110, 47);
+    }
   }
 }
 
