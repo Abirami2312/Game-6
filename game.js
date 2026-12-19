@@ -755,7 +755,7 @@ function drawHUD() {
   ctx.fillStyle = '#9ec5d9';
   ctx.font = '12px Courier New';
   ctx.fillText(
-    '[A/D or Arrows]: Move | [W/Space]: Jump | [E] or Click Gear: Rotate Coupled Ring | [Hold F]: Condense | [R]: Restart',
+    '[A/D]: Move | [W/Space]: Jump | [E/Click]: Rotate | [Hold F]: Condense | [P]: Pause | [M]: Mute | [R]: Restart',
     24,
     45
   );
