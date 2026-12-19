@@ -879,8 +879,21 @@ function loop(now) {
 
 // --- INPUT HANDLERS ---
 window.addEventListener('keydown', (e) => {
+  if (['ArrowLeft', 'ArrowRight', 'ArrowUp', 'Space'].includes(e.code)) {
+    e.preventDefault();
+  }
   keys[e.code] = true;
   sfx.init();
+
+  if (e.code === 'KeyP') {
+    if (gameState === STATE.PLAYING) {
+      stateBeforePause = STATE.PLAYING;
+      gameState = STATE.PAUSED;
+    } else if (gameState === STATE.PAUSED) {
+      gameState = stateBeforePause;
+    }
+    return;
+  }
 
   if (e.code === 'KeyR') {
     initLevel(currentLevel);
