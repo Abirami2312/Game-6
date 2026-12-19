@@ -842,6 +842,16 @@ function render() {
       '[ CLICK OR PRESS SPACE FOR DECK 02 FINALE ]',
       '#4ef59b'
     );
+  } else if (gameState === STATE.PAUSED) {
+    drawModal(
+      'GAME PAUSED',
+      [
+        'The deck pressure and condensation clock are paused.',
+        'Take a breath, diver.'
+      ],
+      '[ PRESS P TO RESUME ]',
+      '#ffd166'
+    );
   } else if (gameState === STATE.GAME_OVER) {
     drawModal(
       'ALEMBIC FAILURE',
