@@ -1,0 +1,31 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+}
+
+body {
+  background-color: #061017;
+  color: #d9eef5;
+  font-family: 'Courier New', Courier, monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+#game-wrapper {
+  position: relative;
+  border: 2px solid #2b546e;
+  box-shadow: 0 0 42px rgba(0, 12, 22, 0.95), inset 0 0 22px rgba(86, 214, 198, 0.14);
+  background: #0a1822;
+}
+
+canvas {
+  display: block;
+  max-width: 100vw;
+  max-height: 100vh;
+  cursor: pointer;
+}
