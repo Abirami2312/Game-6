@@ -996,6 +996,13 @@ window.addEventListener('mouseup', () => {
   mouse.down = false;
 });
 
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden && gameState === STATE.PLAYING) {
+    stateBeforePause = STATE.PLAYING;
+    gameState = STATE.PAUSED;
+  }
+});
+
 // Boot initial Deck 01 preview
 initLevel(1);
 requestAnimationFrame(loop);
