@@ -906,6 +906,11 @@ window.addEventListener('keydown', (e) => {
     return;
   }
 
+  if (e.code === 'KeyM') {
+    sfx.muted = !sfx.muted;
+    return;
+  }
+
   if (e.code === 'KeyR') {
     initLevel(currentLevel);
     gameState = STATE.PLAYING;
