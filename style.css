@@ -18,6 +18,8 @@ body {
 
 #game-wrapper {
   position: relative;
+  width: min(1280px, 100vw);
+  aspect-ratio: 16 / 9;
   border: 2px solid #2b546e;
   box-shadow: 0 0 42px rgba(0, 12, 22, 0.95), inset 0 0 22px rgba(86, 214, 198, 0.14);
   background: #0a1822;
