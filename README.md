@@ -12,6 +12,8 @@ A single-screen 2D HTML5 Canvas / JavaScript condense-driven platformer set in s
 - **E** (near a valve ring) or **Click any Ring**: Rotate coupled rigging-ballast gears, transferring momentum to neighboring puzzle rings.
 - **Hold F** (or hold Mouse Click beside a flask): Condense vapor fractions into pure elixirs. Make sure the linked rings align with their green target notches first, or the flask will overheat!
 - **R**: Instant restart of the current level.
+- **P**: Pause or resume the current level.
+- **M**: Toggle game audio.
 
 ## Levels & Mechanics
 - **Deck 01 (Ballast Tutorial Hold)**: Controlled tutorial room to master basic coupled-ring alignment and elixir condensation before shifting cannon ballast begins cycling.
