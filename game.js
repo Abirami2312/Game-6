@@ -24,7 +24,7 @@ class GalleonAudio {
   }
 
   playTone(freq, type, duration, vol = 0.14, slideTo = null) {
-    if (!this.ctx) return;
+    if (!this.ctx || this.muted) return;
     const now = this.ctx.currentTime;
     const osc = this.ctx.createOscillator();
     const gain = this.ctx.createGain();
