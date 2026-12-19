@@ -610,7 +610,7 @@ function drawRingsAndFlasks() {
     ctx.restore();
 
     // Current rotating valve pointer (Gold bar)
-    const cAng = slotAngles[ring.slot];
+    const cAng = slotAngles[ring.slot] + ring.momentum * 0.18;
     ctx.save();
     ctx.rotate(cAng);
     ctx.fillStyle = aligned ? '#5ef2c8' : '#ffd166';
