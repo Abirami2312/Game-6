@@ -86,6 +86,7 @@ const STATE = {
 };
 
 let gameState = STATE.MENU;
+let stateBeforePause = STATE.PLAYING;
 let currentLevel = 1;
 let loseReason = '';
 let globalTime = 0;
