@@ -12,6 +12,7 @@ class GalleonAudio {
   constructor() {
     this.ctx = null;
     this.initialized = false;
+    this.muted = false;
   }
 
   init() {
