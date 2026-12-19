@@ -1029,6 +1029,10 @@ window.addEventListener('mouseup', () => {
   mouse.down = false;
 });
 
+canvas.addEventListener('contextmenu', (e) => {
+  e.preventDefault();
+});
+
 document.addEventListener('visibilitychange', () => {
   if (document.hidden && gameState === STATE.PLAYING) {
     stateBeforePause = STATE.PLAYING;
