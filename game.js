@@ -1040,6 +1040,13 @@ document.addEventListener('visibilitychange', () => {
   }
 });
 
+window.addEventListener('blur', () => {
+  for (const key of Object.keys(keys)) {
+    keys[key] = false;
+  }
+  mouse.down = false;
+});
+
 // Boot initial Deck 01 preview
 initLevel(1);
 requestAnimationFrame(loop);
