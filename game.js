@@ -94,6 +94,12 @@ let globalTime = 0;
 let shakeTimer = 0;
 let bestTimes = {};
 
+try {
+  bestTimes = JSON.parse(localStorage.getItem('galleon-alembic-best-times')) || {};
+} catch (error) {
+  bestTimes = {};
+}
+
 // Input state
 const keys = {};
 const mouse = { x: 0, y: 0, down: false };
