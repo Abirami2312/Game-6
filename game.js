@@ -468,6 +468,7 @@ function update(dt) {
   // 5. Check Level Win Condition (all flasks isolated)
   if (flasks.every((f) => f.isolated)) {
     sfx.playVictory();
+    recordBestTime(currentLevel);
     if (currentLevel < 2) {
       gameState = STATE.LEVEL_CLEAR;
     } else {
