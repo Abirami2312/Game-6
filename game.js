@@ -92,6 +92,7 @@ let currentLevel = 1;
 let loseReason = '';
 let globalTime = 0;
 let shakeTimer = 0;
+let bestTimes = {};
 
 // Input state
 const keys = {};
