@@ -241,6 +241,20 @@ function initLevel(lvlNum) {
   vaporParticles.length = 0;
 }
 
+function recordBestTime(lvlNum) {
+  if (!level) return;
+  const elapsed = level.cfg.timeLimit - level.timer;
+  const previous = bestTimes[lvlNum];
+  if (previous === undefined || elapsed < previous) {
+    bestTimes[lvlNum] = elapsed;
+    try {
+      localStorage.setItem('galleon-alembic-best-times', JSON.stringify(bestTimes));
+    } catch (error) {
+      // Storage may be unavailable in privacy-restricted browser contexts.
+    }
+  }
+}
+
 // Rotate a ring and transfer coupled gear momentum to its neighbor!
 function rotateRing(ringIndex, step = 1) {
   if (!level || gameState !== STATE.PLAYING) return;
